@@ -56,6 +56,7 @@ title: Home
       <h2 id="recent-updates">Updates</h2>
     </div>
     <ul class="compact-academic-list">
+      <li><time datetime="2026-12-03">Dec. 2026</time><span><a href="https://www.mdpi.com/2227-7390/14/23/4451">Differenced-EMA risk-parameter control paper</a> published in <em>Mathematics</em>.</span></li>
       <li><time datetime="2026">2026</time><span>Submitted TRIM, visual episodic-memory diagnostics, ManiSeg, and EmergUAV-Bench to <em>IEEE ICASSP 2027</em>.</span></li>
       <li><time datetime="2026">2026</time><span>Released the <a href="https://arxiv.org/abs/2607.23870">MulRobBench preprint</a>.</span></li>
       <li><time datetime="2026-02">2026</time><span>Joined Zayed University as a remote Research Assistant in February.</span></li>

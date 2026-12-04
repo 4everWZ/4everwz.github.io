@@ -1,3 +1,9 @@
+- id: "differenced-ema-risk-control"
+  group: "2026"
+  title: "Zero-DC-Gain Differenced-EMA Control Bounds Risk-Parameter Drift: Closed Forms and a Gold Case Study"
+  content: |
+    <p>Xueping Diao<sup>*</sup>, Xueqiang Lv, <strong>Weizheng Wang</strong>, Junyi Wu.</p>
+    <p><em>Mathematics</em>, 14(23), 4451. Published 3 December 2026. <a href="https://www.mdpi.com/2227-7390/14/23/4451">Publisher</a></p>
 - id: "fhs-deim"
   group: "2026"
   title: "FHS-DEIM: Frequency-Aware Hybrid Encoding with Spiral Mamba for Infrared UAV Search and Rescue"

@@ -50,6 +50,9 @@ Assert-FileContains -Path "_data/publications.yml" -Pattern "045355" -Message "T
 Assert-FileContains -Path "_data/publications.yml" -Pattern "Improved YOLOv11" -Message "The earlier YOLOv11 paper should be retained"
 Assert-FileContains -Path "_data/publications.yml" -Pattern "Ordos Open-Pit Coal Mine" -Message "The earlier Ordos paper should be retained"
 $publications = Get-Content -Raw -LiteralPath "_data/publications.yml"
+if ($publications -notmatch '14\(23\), 4451\. Published 3 December 2026' -or $publications -notmatch 'www\.mdpi\.com/2227-7390/14/23/4451') {
+  throw "The Differenced-EMA paper should link to its verified publication"
+}
 $gold = [regex]::Match($publications, '(?ms)^- id: "gold-volatility".*?(?=^- id:|\z)').Value
 if (-not $gold -or [regex]::Matches($publications, '^- id: "gold-volatility"', 'Multiline').Count -ne 1) {
   throw "the published Mathematics paper should occur exactly once"
@@ -59,8 +62,8 @@ if ($gold -notmatch 'Xueping Diao<sup>\*</sup>, Xueqiang Lv, <strong>Weizheng Wa
     $gold -notmatch 'www\.mdpi\.com/2227-7390/14/21/4115') {
   throw "The Mathematics citation should preserve verified authors and the publisher's citation"
 }
-if ([regex]::Matches($publications, '^- id:', 'Multiline').Count -ne 14) {
-  throw "Publications should retain all 13 earlier entries plus the published Mathematics paper"
+if ([regex]::Matches($publications, '^- id:', 'Multiline').Count -ne 15) {
+  throw "Publications should retain all 13 earlier entries plus both published Mathematics papers"
 }
 if ([regex]::Matches($publications, 'Submitted to <em>').Count -ne 6 -or
     [regex]::Matches($publications, 'Submitted to <em>IEEE ICASSP 2027').Count -ne 4) {
