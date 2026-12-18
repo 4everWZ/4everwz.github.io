@@ -60,6 +60,6 @@ end
 
 years = read_data.call('publications').map { |entry| entry.fetch('group').to_i }
 raise 'Publications must remain in descending year order' unless years == years.sort.reverse
-expected_projects = %w[jetson-vlm-lab deim-jetson video-alert-system dailypaper cleanslatetab snappin]
-raise 'Open-source selection differs from the current CV' unless read_data.call('software').map { |entry| entry['id'] } == expected_projects
+expected_projects = %w[jetson-vlm-lab deim-jetson tuber-studio video-alert-system dailypaper cleanslatetab snappin]
+raise 'Open-source selection differs from the approved project list' unless read_data.call('software').map { |entry| entry['id'] } == expected_projects
 puts 'Pagination verification passed.'
