@@ -44,7 +44,7 @@ $mulrobbench = [regex]::Match((Get-Content -Raw -LiteralPath "_data/publications
 if ($mulrobbench -notmatch 'arXiv preprint' -or $mulrobbench -notmatch 'arxiv\.org/abs/2607\.23870' -or $mulrobbench -match 'Submitted to') {
   throw "MulRobBench should link the arXiv preprint without a journal submission status"
 }
-Assert-FileContains -Path "_data/publications.yml" -Pattern "Submitted to <em>Remote Sensing" -Message "H2T-DEIM should use the CV's current submission venue"
+Assert-FileContains -Path "_data/publications.yml" -Pattern "Submitted to <em>IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing" -Message "H2T-DEIM should use the CV's current submission venue"
 Assert-FileContains -Path "_data/listings.yml" -Pattern "Submitted manuscripts are not yet accepted" -Message "Submission status should be explicit"
 Assert-FileContains -Path "_data/publications.yml" -Pattern "045355" -Message "The Engineering Research Express article number should match the CV"
 Assert-FileContains -Path "_data/publications.yml" -Pattern "Improved YOLOv11" -Message "The earlier YOLOv11 paper should be retained"

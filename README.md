@@ -11,7 +11,7 @@ Content follows the complete CV in `D:\Code\Latex\Awesome_CV` (`resume.tex`, `re
 
 Complete lists use static pagination with no client-side JavaScript or extra plugin: publications (4 papers/page), experience (3 entries/page), and selected open-source projects (3/page). Edit their entries in `_data/publications.yml`, `_data/experience.yml`, and `_data/software.yml`; patents are in `_data/patents.yml` and appear after the final publication page. Shared display settings are in `_data/listings.yml`.
 
-The root Markdown files serve page 1; numbered route files live in `pages/`. When entries require another page, add a route file following the existing pattern. The build verification below catches missing pages, omissions, duplicates, ordering errors, and broken pagination links. Open-source selection follows the six projects in the current CV; miscellaneous utility repositories are excluded.
+The root Markdown files serve page 1; numbered route files live in `pages/`. When entries require another page, add a route file following the existing pattern. The build verification below catches missing pages, omissions, duplicates, ordering errors, and broken pagination links. Open Source includes selected CV projects and Tuber Studio.
 
 Validate content and build using the locked Ruby dependencies:
 

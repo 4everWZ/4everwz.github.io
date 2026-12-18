@@ -12,6 +12,13 @@
     <p class="item-meta">Edge AI · <a href="https://github.com/4everWZ/DEIM_Jetson_Acceleration">GitHub</a></p>
 
     ONNX/TensorRT deployment and FP16/INT8 benchmarking with correctness, latency, and power measurements.
+- id: "tuber-studio"
+  group: "Selected Projects"
+  title: "Tuber Studio"
+  content: |
+    <p class="item-meta">Real-time multimodal AI · <a href="https://github.com/4everWZ/Tuber_Studio">GitHub</a></p>
+
+    A self-hosted studio with real-time voice interaction, a background agent, storyboard-to-video tools, and an OBS-ready avatar stage.
 - id: "video-alert-system"
   group: "Selected Projects"
   title: "Video-based Intelligent Alert System"

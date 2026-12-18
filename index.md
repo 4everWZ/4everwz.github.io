@@ -17,7 +17,7 @@ title: Home
     <p>I build and evaluate multimodal AI systems for UAVs and edge devices. From February to August 2026, I worked remotely as a Research Assistant at Zayed University on protocol-conditioned evaluation of multimodal UAV agents.</p>
     <p>Before Adelaide, I completed a B.Eng. in Computer Science and Technology at North China Institute of Science and Technology, where I worked on UAV monitoring, object detection, and practical perception systems.</p>
     <p class="research-interests"><strong>Research interests:</strong> multimodal evaluation, visual episodic memory, efficient vision, structured pruning, and UAV/edge AI.</p>
-    <p><strong>Selected projects:</strong> <a href="https://github.com/4everWZ/jetson-vlm-lab">Jetson VLM Lab</a> (multimodal inference benchmarks) and <a href="https://github.com/4everWZ/DEIM_Jetson_Acceleration">DEIM Jetson Acceleration</a> (ONNX/TensorRT and FP16/INT8 profiling).</p>
+    <p><strong>Selected projects:</strong> <a href="https://github.com/4everWZ/jetson-vlm-lab">Jetson VLM Lab</a> (multimodal inference benchmarks), <a href="https://github.com/4everWZ/DEIM_Jetson_Acceleration">DEIM Jetson Acceleration</a> (ONNX/TensorRT and FP16/INT8 profiling), and <a href="https://github.com/4everWZ/Tuber_Studio">Tuber Studio</a> (real-time avatar and video tools).</p>
     <ul class="profile-links" aria-label="Profile links">
       <li><a href="mailto:weizheng.wang.cs@gmail.com">Email</a></li>
       <li><a href="{{ '/assets/CV.pdf' | relative_url }}">CV</a></li>
@@ -37,7 +37,7 @@ title: Home
     <ol class="academic-list publication-preview-list">
       <li>
         <p class="item-title">A Lightweight Thermal Denoising and Occlusion-Robust Infrared Detection Model for Substation Equipment</p>
-        <p>J. Wu<sup>†</sup>, <strong>W. Wang<sup>†</sup></strong>, Y. Niu, X. Shi, and L. Tian. <em>IEEE ICIP</em>, 2026. <a href="https://github.com/4everWZ/PO-YOLO">Code</a></p>
+        <p>J. Wu<sup>†</sup>, <strong>W. Wang<sup>†</sup></strong>, Y. Niu, X. Shi, and L. Tian. <em>IEEE ICIP</em>, 2026. <a href="https://ieeexplore.ieee.org/document/11630541">IEEE Xplore</a> · <a href="https://github.com/4everWZ/PO-YOLO">Code</a></p>
       </li>
       <li>
         <p class="item-title">MulRobBench: A Decision-Level Benchmark for Safe and Security-Policy-Compliant Multimodal UAV Agents</p>
@@ -109,7 +109,7 @@ title: Home
       <a href="{{ '/awards/' | relative_url }}">View all</a>
     </div>
     <ul class="compact-academic-list">
-      <li><time datetime="2025">2025</time><span>University of Adelaide Global Citizens 30% International Scholarship</span></li>
+      <li><time datetime="2025">2025</time><span>Global Citizens International Scholarship (highest tier)</span></li>
       <li><time datetime="2024">2024</time><span>Principal Investigator, National Undergraduate Innovation Training Program</span></li>
       <li><time datetime="2023">2023</time><span>Second Prize, Challenge Cup Science and Technology Invention and Creation Track</span></li>
     </ul>

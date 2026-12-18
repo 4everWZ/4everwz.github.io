@@ -18,10 +18,10 @@
     <p>An offline, protocol-conditioned UAV decision benchmark with 3,024 samples, 17 task-taxonomy nodes, 12 scoring dimensions, and evaluation of 17 multimodal models. Separates semantic decision quality from structural compliance, unsafe actions, and parsing failures.</p>
 - id: "h2t-deim"
   group: "2026"
-  title: "H2T-DEIM: Hilbert–Haar Representation with Tri-Modal Multi-Dimensional Pruning for Maritime Small-Object Detection from Uncrewed Aerial Vehicle Imagery"
+  title: "Hilbert–Haar Representation with Tri-Modal Multi-Dimensional Pruning for Maritime Human Search from Uncrewed Aerial Vehicle Imagery"
   content: |
     <p>Junyi Wu<sup>†</sup>, <strong>Weizheng Wang<sup>†</sup></strong>, Liqin Tian, Qing Tian, Yong Niu, Yi Jiang.</p>
-    <p>2026 · Submitted to <em>Remote Sensing</em>.</p>
+    <p>2026 · Submitted to <em>IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing (JSTARS)</em>.</p>
     <p>Combines Hilbert-Mamba context modeling, Haar wavelet downsampling, and structured pruning across CNN, Transformer, and state-space widths for maritime small-object detection and Jetson deployment.</p>
 - id: "gold-volatility"
   group: "2026"
@@ -61,7 +61,7 @@
   group: "2026"
   title: "A Lightweight Thermal Denoising and Occlusion-Robust Infrared Detection Model for Substation Equipment"
   content: |
-    <p>Junyi Wu<sup>†</sup>, <strong>Weizheng Wang<sup>†</sup></strong>, Yong Niu, Xiaoan Shi, Liqin Tian (2026). <em>IEEE ICIP</em>. <a href="https://github.com/4everWZ/PO-YOLO">Code</a></p>
+    <p>Junyi Wu<sup>†</sup>, <strong>Weizheng Wang<sup>†</sup></strong>, Yong Niu, Xiaoan Shi, Liqin Tian (2026). <em>IEEE ICIP</em>. <a href="https://ieeexplore.ieee.org/document/11630541">IEEE Xplore</a> · <a href="https://github.com/4everWZ/PO-YOLO">Code</a></p>
 - id: "lfl-yolo"
   group: "2025"
   title: "A lightweight insulator defect detection algorithm based on drone images for power line inspection"

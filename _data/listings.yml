@@ -20,7 +20,7 @@ experience:
 software:
   title: Open Source
   section: Selected Work
-  description: Six selected projects in edge AI, computer vision, research tools, and desktop software.
+  description: Selected projects in multimodal AI, edge AI, computer vision, research tools, and desktop software.
   base_url: /software/
   per_page: 3
   related_url: /assets/CV.pdf
