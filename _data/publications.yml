@@ -1,3 +1,9 @@
+- id: "overlapping-label-information-budgets"
+  group: "2026"
+  title: "Overlapping-Label Information Budgets: A Reporting Checklist and Entropy Diagnostics for Deep Forecasting"
+  content: |
+    <p>Xueping Diao<sup>*</sup>, Xueqiang Lü, <strong>Weizheng Wang</strong>, Junyi Wu.</p>
+    <p><em>Entropy</em>, 28(12), 1416. Published 18 December 2026 (early access). DOI: 10.3390/e28121416. <a href="https://www.mdpi.com/1099-4300/28/12/1416">Publisher</a></p>
 - id: "differenced-ema-risk-control"
   group: "2026"
   title: "Zero-DC-Gain Differenced-EMA Control Bounds Risk-Parameter Drift: Closed Forms and a Gold Case Study"
